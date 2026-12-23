@@ -1,5 +1,5 @@
--- Name: Bhaskar Singh
--- Roll No: RU-25-10384
+﻿-- Name: Shiwank Trivedi
+-- Roll No: RU 25 11385
 -- Unit: 4 | Question: 4.2
 -- Practical: Database Normalization
 
@@ -75,3 +75,4 @@ FROM Orders o
 JOIN Customer c ON o.customer_id = c.customer_id
 JOIN Order_Item oi ON o.order_id = oi.order_id
 JOIN Product p ON oi.product_id = p.product_id;
+

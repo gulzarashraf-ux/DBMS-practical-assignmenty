@@ -1,5 +1,5 @@
--- Name: Bhaskar Singh
--- Roll No: RU-25-10384
+﻿-- Name: Shiwank Trivedi
+-- Roll No: RU 25 11385
 -- Unit: 4 | Question: 4.3
 -- Practical: Transaction Control
 
@@ -46,3 +46,4 @@ WHERE account_id = 1
 FOR UPDATE;
 
 COMMIT;
+

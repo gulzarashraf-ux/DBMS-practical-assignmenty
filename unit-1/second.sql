@@ -1,5 +1,5 @@
--- Name: Bhaskar Singh
--- Roll No: RU-25-10384
+﻿-- Name: Shiwank Trivedi
+-- Roll No: RU 25 11385
 -- Unit: 1 | Question: 1.2
 -- Practical: Clinic Database
 
@@ -14,8 +14,8 @@ CREATE TABLE Doctor (
     doctor_id INT PRIMARY KEY,
     doctor_name VARCHAR(100) NOT NULL,
     specialization VARCHAR(100)
-);-- Name: Bhaskar Singh
--- Roll No: RU-25-10384
+);-- Name: Shiwank Trivedi
+-- Roll No: RU 25 11385
 -- Unit: 1 | Question: 1.2
 -- Practical: Clinic Database
 
@@ -129,3 +129,4 @@ JOIN Patient p ON a.patient_id = p.patient_id
 JOIN Doctor d ON a.doctor_id = d.doctor_id;
 
 SELECT * FROM Billing;
+

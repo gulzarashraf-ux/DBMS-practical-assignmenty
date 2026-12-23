@@ -1,5 +1,5 @@
--- Name: Bhaskar Singh
--- Roll No: RU-25-10384
+﻿-- Name: Shiwank Trivedi
+-- Roll No: RU 25 11385
 -- Unit: 5 | Question: 5.2
 -- Practical: Automated Audit Trail (MySQL compatible)
 
@@ -83,3 +83,4 @@ ORDER BY audit_id;
 
 -- Display remaining products
 SELECT * FROM Product_aud;
+

@@ -1,5 +1,5 @@
--- Name: Bhaskar Singh
--- Roll No: RU-25-10384
+﻿-- Name: Shiwank Trivedi
+-- Roll No: RU 25 11385
 -- Unit: 3 | Question: 3.2
 -- Practical: Retail Analytics
 
@@ -97,3 +97,4 @@ WITH customer_totals AS (
 SELECT *
 FROM customer_totals
 WHERE total_spent > (SELECT AVG(total_spent) FROM customer_totals);
+

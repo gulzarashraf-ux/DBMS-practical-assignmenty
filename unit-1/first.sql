@@ -1,5 +1,5 @@
--- Name: Bhaskar Singh
--- Roll No: RU-25-10384
+﻿-- Name: Shiwank Trivedi
+-- Roll No: RU 25 11385
 -- Unit: 1 | Question: 1.1
 -- Practical: University Database Blueprint
 
@@ -59,3 +59,4 @@ SELECT * FROM Department;
 SELECT * FROM Student;
 SELECT * FROM Course;
 SELECT * FROM Enrollment;
+
