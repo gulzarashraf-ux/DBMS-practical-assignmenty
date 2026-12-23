@@ -1,5 +1,5 @@
-﻿-- Name: Shiwank Trivedi
--- Roll No: RU 25 11385
+﻿-- Name: Gulzar Ashraf
+-- Roll No: 10536
 -- Unit: 5 | Question: 5.1
 -- Practical: Salary Function and Procedure
 
@@ -83,6 +83,7 @@ AS net_salary;
 CALL process_payroll(10, DATE '2026-12-01');
 
 SELECT * FROM Salary_Transaction;
+
 
 
 

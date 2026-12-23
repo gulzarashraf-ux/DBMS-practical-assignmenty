@@ -1,5 +1,5 @@
-﻿-- Name: Shiwank Trivedi
--- Roll No: RU 25 11385
+﻿-- Name: Gulzar Ashraf
+-- Roll No: 10536
 -- Unit: 2 | Question: 2.1
 -- Practical: Campus Placement System
 
@@ -75,4 +75,5 @@ SELECT s.student_name, i.result
 FROM Interview i
 JOIN Application a ON i.application_id = a.application_id
 JOIN Student s ON a.student_id = s.student_id;
+
 

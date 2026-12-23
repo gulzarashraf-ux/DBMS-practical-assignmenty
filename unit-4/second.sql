@@ -1,5 +1,5 @@
-﻿-- Name: Shiwank Trivedi
--- Roll No: RU 25 11385
+﻿-- Name: Gulzar Ashraf
+-- Roll No: 10536
 -- Unit: 4 | Question: 4.3
 -- Practical: Transaction Control
 
@@ -46,4 +46,5 @@ WHERE account_id = 1
 FOR UPDATE;
 
 COMMIT;
+
 

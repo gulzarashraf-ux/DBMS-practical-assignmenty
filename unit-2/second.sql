@@ -1,5 +1,5 @@
-﻿-- Name: Shiwank Trivedi
--- Roll No: RU 25 11385
+﻿-- Name: Gulzar Ashraf
+-- Roll No: 10536
 -- Unit: 2 | Question: 2.2
 -- Practical: Online Examination System
 
@@ -59,6 +59,7 @@ SELECT s.student_name, q.question_text, r.answer
 FROM Student_Response r
 JOIN Student s ON r.student_id = s.student_id
 JOIN Question q ON r.question_id = q.question_id;
+
 
 
 

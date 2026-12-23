@@ -1,5 +1,5 @@
-﻿-- Name: Shiwank Trivedi
--- Roll No: RU 25 11385
+﻿-- Name: Gulzar Ashraf
+-- Roll No: 10536
 -- Unit: 3 | Question: 3.1
 -- Practical: Academic Records
 
@@ -83,6 +83,7 @@ SELECT * FROM Student WHERE student_id = 108;
 
 DELETE FROM Enrollment WHERE student_id = 108;
 DELETE FROM Student WHERE student_id = 108;
+
 
 
 
